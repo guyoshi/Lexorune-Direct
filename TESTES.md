@@ -5,7 +5,11 @@ Cada cenário é testado no modo TESTE; marque resultados somente após confirma
 | Cenário | Esperado |
 |---|---|
 | Nova conversa + comando inicial | Lê estado e currículo; apresenta Hello e seu significado e pede repetição, sem fazer pergunta diagnóstica ou tradução antes de ensinar. |
-| Resposta correta | Varia contexto; não repete elogio vazio. |
+| Resposta correta | Avança para outro alvo/contexto; não pede mesma imitação novamente sem motivo. |
+| A01 após Hello reconhecido | Próximo alvo Good morning, depois Goodbye; Hi não substitui os dois. |
+| Nome próprio | Não ensina Hello + próprio nome como apresentação. |
+| Encerramento após Hello/Hi | Proibido: três alvos ainda não verificados, não inventa 5–8 minutos; continua sessão. |
+| Voz perde acesso a GitHub após abertura | Avisa que não salvou e pede voltar a texto para Salvar aula, sem despedida de sucesso. |
 | Erro ou não entendeu | Uma correção curta, apoio e nova tentativa. |
 | Parar no meio | Grava sessão aberta e próxima atividade, não marca concluída. |
 | Abrir chat novo | Retoma exatamente checkpoint confirmado, sem reiniciar. |
