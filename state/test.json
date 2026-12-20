@@ -3,9 +3,25 @@
   "curriculum_version": "2.0.0",
   "mode": "TEST",
   "generation": 1,
-  "revision": 5,
+  "revision": 6,
   "next_lesson": "A02",
-  "open_session": null,
+  "open_session": {
+    "id": "g1-s2",
+    "lesson_id": "A02",
+    "status": "in_progress",
+    "next_activity": "MODEL",
+    "target_ids": [
+      "A02.1",
+      "A02.2",
+      "A02.3"
+    ],
+    "completed_steps": [],
+    "pending_targets": [
+      "A02.1",
+      "A02.2",
+      "A02.3"
+    ]
+  },
   "completed_lessons": [
     "A01"
   ],
@@ -131,6 +147,13 @@
       "date": "2026-12-20",
       "status": "complete",
       "summary": "Três alvos com recuperação independente oral transcrita e uso em situações novas; compreensão auditiva não verificada porque a transcrição podia estar visível. Houve introdução antecipada de conteúdo A03 com apoio, não creditado como alvo A01."
+    },
+    {
+      "id": "g1-s2",
+      "lesson_id": "A02",
+      "date": "2026-12-20",
+      "status": "in_progress",
+      "summary": "Sessão iniciada; aguardando primeira resposta."
     }
   ],
   "events": [
@@ -326,5 +349,9 @@
     }
   ],
   "review_policy_version": "2.0.0",
-  "daily_review": null
+  "daily_review": {
+    "date": "2026-12-20",
+    "attempted": [],
+    "complete": true
+  }
 }
