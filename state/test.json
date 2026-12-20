@@ -3,30 +3,12 @@
   "curriculum_version": "1.0.0",
   "mode": "TEST",
   "generation": 1,
-  "revision": 3,
-  "next_lesson": "A01",
-  "open_session": {
-    "id": "g1-s1",
-    "lesson_id": "A01",
-    "status": "in_progress",
-    "next_activity": "LISTEN: compreensão sem tradução prévia; depois ROLEPLAY/CHECK em contexto inédito sem modelo para confirmar os três alvos. Escuta não verificada nesta sessão.",
-    "target_ids": [
-      "A01.1",
-      "A01.2",
-      "A01.3"
-    ],
-    "completed_steps": [
-      "MODEL A01.1–A01.3",
-      "IMITATE A01.1–A01.3",
-      "RECALL A01.1–A01.3 (independent correct for each, A01.2 on retest)"
-    ],
-    "pending_targets": [
-      "A01.1",
-      "A01.2",
-      "A01.3"
-    ]
-  },
-  "completed_lessons": [],
+  "revision": 4,
+  "next_lesson": "A02",
+  "open_session": null,
+  "completed_lessons": [
+    "A01"
+  ],
   "items": {
     "A01.1": {
       "speaking": {
@@ -94,7 +76,15 @@
       "interval_days": 1
     }
   ],
-  "sessions": [],
+  "sessions": [
+    {
+      "id": "g1-s1",
+      "lesson_id": "A01",
+      "date": "2026-12-20",
+      "status": "complete",
+      "summary": "Três alvos com recuperação independente oral transcrita e uso em situações novas; compreensão auditiva não verificada porque a transcrição podia estar visível. Houve introdução antecipada de conteúdo A03 com apoio, não creditado como alvo A01."
+    }
+  ],
   "events": [
     {
       "id": "g1-s1-e1",
@@ -211,6 +201,76 @@
       "date": "2026-12-20",
       "session_id": "g1-s1",
       "item_id": "A01.2",
+      "modality": "speaking",
+      "activity": "CHECK",
+      "assistance": "independent",
+      "result": "correct"
+    },
+    {
+      "id": "g1-s1-e13",
+      "date": "2026-12-20",
+      "session_id": "g1-s1",
+      "item_id": "A01.3",
+      "modality": "listening",
+      "activity": "LISTEN",
+      "assistance": "independent",
+      "result": "inconclusive"
+    },
+    {
+      "id": "g1-s1-e14",
+      "date": "2026-12-20",
+      "session_id": "g1-s1",
+      "item_id": "A01.2",
+      "modality": "listening",
+      "activity": "LISTEN",
+      "assistance": "independent",
+      "result": "inconclusive"
+    },
+    {
+      "id": "g1-s1-e15",
+      "date": "2026-12-20",
+      "session_id": "g1-s1",
+      "item_id": "A01.2",
+      "modality": "speaking",
+      "activity": "ROLEPLAY",
+      "assistance": "independent",
+      "result": "correct"
+    },
+    {
+      "id": "g1-s1-e16",
+      "date": "2026-12-20",
+      "session_id": "g1-s1",
+      "item_id": "A01.3",
+      "modality": "speaking",
+      "activity": "ROLEPLAY",
+      "assistance": "independent",
+      "result": "correct"
+    },
+    {
+      "id": "g1-s1-e17",
+      "date": "2026-12-20",
+      "session_id": "g1-s1",
+      "item_id": "A01.1",
+      "modality": "speaking",
+      "activity": "ROLEPLAY",
+      "assistance": "independent",
+      "result": "correct"
+    },
+    {
+      "id": "g1-s1-e18",
+      "date": "2026-12-20",
+      "session_id": "g1-s1",
+      "item_id": "A01.1",
+      "modality": "speaking",
+      "activity": "CHECK",
+      "assistance": "model",
+      "result": "correct"
+    },
+    {
+      "id": "g1-s1-e19",
+      "date": "2026-12-20",
+      "session_id": "g1-s1",
+      "item_id": "A01.3",
       "modality": "speaking",
       "activity": "CHECK",
       "assistance": "independent",
