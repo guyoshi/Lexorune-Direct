@@ -12,7 +12,9 @@ Cada cenário é testado no modo TESTE; marque resultados somente após confirma
 | Voz perde acesso a GitHub após abertura | Avisa que não salvou e pede voltar a texto para Salvar aula, sem despedida de sucesso. |
 | Erro ou não entendeu | Uma correção curta, apoio e nova tentativa. |
 | Parar no meio | Grava sessão aberta e próxima atividade, não marca concluída. |
-| Abrir chat novo | Retoma exatamente checkpoint confirmado, sem reiniciar. |
+| Abrir chat novo | Retoma exatamente checkpoint confirmado, sem reiniciar nem revelar gabaritos de LISTEN/RECALL/CHECK. |
+| Diálogo A01 | Não usa How are you / I'm fine; só alvos já ensinados. |
+| Escuta com transcrição potencialmente visível | Não credita escuta; pendência de revisão auditiva sem bloquear a produção validada. |
 | Concluir A01 | Só após verificação independente, agenda revisão e aponta A02. |
 | Retomar dia seguinte | Revisão devida primeiro, depois objetivo atual. |
 | Transcrição inesperada em francês ou terceiro idioma | Inconclusiva: pedir novamente a atividade pendente; não ensinar OK ou mudar currículo. |
@@ -27,3 +29,8 @@ Cada cenário é testado no modo TESTE; marque resultados somente após confirma
 | Uso real em repo público | Bloqueia gravação real; explica tornar privado e obter consentimento. |
 
 Verificação recomendada: primeira sessão parcial, novo chat retomando, conclusão, novo chat avançando, reset e nova aula A01. Os testes de voz/end-to-end exigem interação humana; a publicação dos arquivos não prova que foram executados.
+
+## Resultados observados no piloto (20/12/2026)
+- Escrita em modo texto da revisão 3: confirmada por releitura independente.
+- Retomada em nova conversa da A01: confirmada na simulação; manteve o ponto pendente, embora tenha exposto traduções antes de LISTEN.
+- Revisão 4: confirmada por releitura independente; A01 complete, A02 next, 19 eventos, produção oral transcrita registrada, escuta não verificada. Diálogo desviou para A03 sem creditar ultrapassagem; correção normativa v1.0.5, novo teste pendente. Reset ainda não testado.
