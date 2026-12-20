@@ -4,7 +4,7 @@ Base: progressão Lexorune de sobrevivência → identidade → rotina → servi
 
 | Aula | Competência | Blocos (ordem dos IDs) | Situação de transferência |
 |---|---|---|---|
-| A01 | Cumprimentar e despedir-se | Hello! / Good morning! / Goodbye! | Chegada e saída de um encontro de manhã, sem modelo |
+| A01 | Cumprimentar e despedir-se | Hello! / Good morning! / Goodbye! | Cumprimentar em contexto genérico, cumprimentar pela manhã e despedir-se; cada alvo em recuperação independente. Hi/Bye são variantes aceitas, não alvos adicionais. |
 | A02 | Apresentar-se | I'm [name]. / What's your name? / Nice to meet you. | Conhecer alguém num encontro |
 | A03 | Perguntar como está | How are you? / I'm fine, thanks. / And you? | Encontrar amigo |
 | A04 | Cortesia | Please. / Thank you. / You're welcome. | Pedir objeto e agradecer |
@@ -70,3 +70,5 @@ Após A05, A10, A15, A20, A25, A30, A35, A40, A45, A50, A55 e A60: teste curto c
 
 ## Progressão após A60
 Não inventar aula A61 nem declarar currículo completo. Após avaliação de transferência e retenção, registrar conclusão do ciclo e solicitar ampliação versionada pelo responsável. Próximos módulos previstos: narrativas no passado; futuro e condições; opiniões e conversa; solução de problemas; explicações e hipóteses; histórias e emoções; trabalho e colaboração; projetos; debates; síntese e mediação. Correspondem à arquitetura de 15 mundos do Lexorune, com foco em autonomia B1 e fluência funcional B2. Nenhum nível é certificado por esta tabela.
+
+A01: seguir a aula-modelo concreta da SKILL.md, seção 9. Não encerrar após Hello/Hi, não usar nome próprio como se Hello + nome fosse apresentação. A02 ensina apresentação pessoal.
