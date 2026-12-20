@@ -3,13 +3,13 @@
   "curriculum_version": "1.0.0",
   "mode": "TEST",
   "generation": 1,
-  "revision": 1,
+  "revision": 2,
   "next_lesson": "A01",
   "open_session": {
     "id": "g1-s1",
     "lesson_id": "A01",
     "status": "in_progress",
-    "next_activity": "sondagem inicial de cumprimento",
+    "next_activity": "MODEL A01.1 (Hello!): significado e repetição",
     "target_ids": [
       "A01.1",
       "A01.2",
