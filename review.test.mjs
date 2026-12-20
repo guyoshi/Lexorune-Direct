@@ -1,0 +1,10 @@
+import assert from 'node:assert/strict';
+import {due,schedule,upsert} from './review.mjs';
+const e={item_id:'A01.1',modality:'speaking',date:'2026-12-20',activity:'RECALL',assistance:'independent',result:'correct'};
+let a=schedule(null,e);assert.equal(a.due_date,'2026-12-21');assert.equal(a.interval_days,1);
+let b=schedule(a,e);assert.equal(b.due_date,a.due_date);
+let c=schedule(a,{...e,date:'2026-12-21',activity:'REVIEW'});assert.equal(c.interval_days,3);assert.equal(c.due_date,'2026-12-24');
+let d=schedule(c,{...e,date:'2026-12-24',activity:'REVIEW',result:'incorrect'});assert.equal(d.priority,1);assert.equal(d.interval_days,1);
+let f=schedule(d,{...e,date:'2026-12-25',activity:'REVIEW',result:'inconclusive'});assert.equal(f.priority,1);assert.equal(f.interval_days,1);assert.equal(f.due_date,'2026-12-26');
+let q=upsert([],e);q=upsert(q,{...e,modality:'listening'});q=upsert(q,e);assert.equal(q.length,2);
+assert.equal(due(q,'2026-12-20').length,0);assert.equal(due(q,'2026-12-21',['A01.1|speaking']).length,1);assert.equal(due(q,'2026-12-21',[],1).length,1);console.log('review tests passed');

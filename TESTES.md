@@ -34,3 +34,10 @@ Verificação recomendada: primeira sessão parcial, novo chat retomando, conclu
 - Escrita em modo texto da revisão 3: confirmada por releitura independente.
 - Retomada em nova conversa da A01: confirmada na simulação; manteve o ponto pendente, embora tenha exposto traduções antes de LISTEN.
 - Revisão 4: confirmada por releitura independente; A01 complete, A02 next, 19 eventos, produção oral transcrita registrada, escuta não verificada. Diálogo desviou para A03 sem creditar ultrapassagem; correção normativa v1.0.5, novo teste pendente. Reset ainda não testado.
+
+## v2.0.0 — currículo compacto e agenda
+- A02 = bloco 001 linha 2; A07 = bloco 002 linha 1; A568 = bloco 095 linha 4; ler apenas ficha ativa.
+- Validar sequência prev/next, IDs únicos, importação completa ledger/100 prioritárias/âncoras/204 sentidos; audit.json gerado.
+- A01 em reset: praticar 15–20 min com compreensão, recuperação e conversação, não só três imitações. Não introduzir A03 durante A01/A02. Sem relógio não inventar duração. Aulas rápidas: aplicação adicional, depois ficha seguinte se houver tempo e conclusão gravada.
+- Revisão: testar primeiro acerto +1 dia, segundo em dia devido +3, depois +7, erro +1, ambíguo sem penalização, uma modalidade não credita outra, mesmo dia não aumenta intervalo, retomar sem aquecimento duplicado. Se voz não salva, confirmar pelo chat textual.
+- Novo estado v2 preserva A01 concluída e A02 próxima do piloto; escuta pendente. Reset restaura A01 e versão 2.0.0; repositório real vazio. Testes humanos de duração, fluência e uso auditivo continuam pendentes.

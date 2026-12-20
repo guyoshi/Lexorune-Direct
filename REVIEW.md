@@ -1,0 +1,18 @@
+# Motor de revisão espaçada v2.0.0 (persistência nativa no JSON)
+
+Inspirado no motor de memória do Lexorune (FSRS-6 no aplicativo, revisão por expressão/modalidade). Este projeto usa uma regra determinística de intervalos, não implementa FSRS completo nem promete retenção de 90%. Pode aplicar manualmente pelo GPT ou executar review.mjs se houver ambiente JavaScript. Não precisa de backend externo.
+
+## Antes da primeira atividade
+- Uma vez por data local e geração, carregar review_queue. Não repetir aquecimento numa retomada de checkpoint do mesmo dia. daily_review = {date, attempted: [item_id|modality], complete}. Se vazio, iniciar a aula imediatamente. Se existe dívida, priorizar erros/dificuldades, mais vencidos, depois amostra antiga; máximo 4–6 cartões / cerca de 4–5 min. Reserve ao menos uma recuperação auditiva e uma oral quando elegíveis; não selecionar só modalidade fácil. Não travar aula por backlog.
+- Só conhecimento apresentado; não introduzir conteúdo futuro. Para a expressão de revisão A<n>.<m>, obtenha a ficha A<n> pelo mesmo bloco/linha do INSTANT.md e localize apenas o alvo <m>; não confie em memória antiga. Agrupe cartões do mesmo bloco numa única leitura quando útil. Misturar temas de módulos anteriores. Recuperação sem resposta/modelo; variar pistas, interlocutor ou cenário. Uma tentativa por turno. Registar dificuldade e assistência. Se áudio indisponível, adiar modalidades orais/escuta e não marcar como acerto.
+- Se listening.state=0 em item de aula concluída cuja escuta estava pendente, criar fila de listening independente para próxima data; nunca confundir produção com escuta.
+
+## Algoritmo
+Chave: item_id + modality (listening/speaking/reading/writing). Cada registro na fila: due_date ISO, interval_days, streak, last_reviewed_date, last_result, priority (0 normal/1 reforço), last_success_date. Para evento novo, mantenha modalidades distintas, IDs estáveis da ficha. 
+- Exposição ou imitação: estado 1 ou 2; primeira revisão independente +1 dia se não havia fila.
+- Acerto independente: se recuperação em dias distintos, progrida na escada 1,3,7,14,30,60,120 dias. Primeira recuperação do dia ou primeira prática independente lança +1 dia; nova recuperação correta no dia seguinte progride +3; após +3, +7 etc. Não aumentar intervalo por repetir várias vezes na mesma data; não adiantar cartões estáveis só para ganhar acertos.
+- Erro independente: prioridade de reforço, streak 0, próxima revisão +1 dia; corrigir e variar agora se útil. Não decrementar histórico de retenção indiscriminadamente; marcar needs_review. Acerto com pista/modelo não sobe intervalo nem domínio; se tarefa de revisão assistida, reforço +1 dia. Uma nova tentativa com resposta dada não apaga episódio de erro.
+- Inconclusivo/skip (ruído, transcrição, falta de tempo, texto visível): não penalizar nem promover, manter intervalos e estado; não repetir fila naquele dia (attempted), reagendar +1 dia se devida, conservar prioridade, separar evidência faltante.
+- Estado 0 nunca apresentado; 1 exposto; 2 prática/recuperação inicial; 3 duas recuperações independentes bem-sucedidas em dias diferentes >=24h, mais transferência contextual; 4 prática retida >=7 dias e uso espontâneo em diversas situações. Estados separados por modalidade, reabrir necessidades de revisão sem apagar histórico. Não certificar B2.
+
+Prova: gravar evento com date, item, modality, activity, assistance/result. Só após confirmação de atualização SHA, revision e re-leitura mudar cursor. O relógio de aprendizagem deve ser local; não inventar datas. As funções de review.mjs são referência determinística para a fila, não executam via modo de voz por si mesmas.
