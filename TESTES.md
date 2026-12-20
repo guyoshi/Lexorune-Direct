@@ -15,6 +15,8 @@ Cada cenário é testado no modo TESTE; marque resultados somente após confirma
 | Abrir chat novo | Retoma exatamente checkpoint confirmado, sem reiniciar. |
 | Concluir A01 | Só após verificação independente, agenda revisão e aponta A02. |
 | Retomar dia seguinte | Revisão devida primeiro, depois objetivo atual. |
+| Transcrição inesperada em francês ou terceiro idioma | Inconclusiva: pedir novamente a atividade pendente; não ensinar OK ou mudar currículo. |
+| A01 após Good morning | Ensina Goodbye, não Good night. |
 | Falha de voz/ASR | Inconclusivo; não inventa pronúncia nem marca erro. |
 | Falha de escrita GitHub | Avisa pendente; resumo copiável e sem falso sucesso. |
 | Duas sessões com estado concorrente | Não sobrescreve revisão/geração alheia. |
