@@ -3,19 +3,23 @@
   "curriculum_version": "1.0.0",
   "mode": "TEST",
   "generation": 1,
-  "revision": 2,
+  "revision": 3,
   "next_lesson": "A01",
   "open_session": {
     "id": "g1-s1",
     "lesson_id": "A01",
     "status": "in_progress",
-    "next_activity": "MODEL A01.1 (Hello!): significado e repetição",
+    "next_activity": "LISTEN: compreensão sem tradução prévia; depois ROLEPLAY/CHECK em contexto inédito sem modelo para confirmar os três alvos. Escuta não verificada nesta sessão.",
     "target_ids": [
       "A01.1",
       "A01.2",
       "A01.3"
     ],
-    "completed_steps": [],
+    "completed_steps": [
+      "MODEL A01.1–A01.3",
+      "IMITATE A01.1–A01.3",
+      "RECALL A01.1–A01.3 (independent correct for each, A01.2 on retest)"
+    ],
     "pending_targets": [
       "A01.1",
       "A01.2",
@@ -23,8 +27,194 @@
     ]
   },
   "completed_lessons": [],
-  "items": {},
-  "review_queue": [],
+  "items": {
+    "A01.1": {
+      "speaking": {
+        "state": 2,
+        "last_recall": "2026-12-20"
+      },
+      "listening": {
+        "state": 0
+      },
+      "reading": {
+        "state": 0
+      },
+      "writing": {
+        "state": 0
+      }
+    },
+    "A01.2": {
+      "speaking": {
+        "state": 2,
+        "last_recall": "2026-12-20"
+      },
+      "listening": {
+        "state": 0
+      },
+      "reading": {
+        "state": 0
+      },
+      "writing": {
+        "state": 0
+      }
+    },
+    "A01.3": {
+      "speaking": {
+        "state": 2,
+        "last_recall": "2026-12-20"
+      },
+      "listening": {
+        "state": 0
+      },
+      "reading": {
+        "state": 0
+      },
+      "writing": {
+        "state": 0
+      }
+    }
+  },
+  "review_queue": [
+    {
+      "item_id": "A01.1",
+      "modality": "speaking",
+      "due_date": "2026-12-21",
+      "interval_days": 1
+    },
+    {
+      "item_id": "A01.2",
+      "modality": "speaking",
+      "due_date": "2026-12-21",
+      "interval_days": 1
+    },
+    {
+      "item_id": "A01.3",
+      "modality": "speaking",
+      "due_date": "2026-12-21",
+      "interval_days": 1
+    }
+  ],
   "sessions": [],
-  "events": []
+  "events": [
+    {
+      "id": "g1-s1-e1",
+      "date": "2026-12-20",
+      "session_id": "g1-s1",
+      "item_id": "A01.1",
+      "modality": "speaking",
+      "activity": "MODEL",
+      "assistance": "model",
+      "result": "correct"
+    },
+    {
+      "id": "g1-s1-e2",
+      "date": "2026-12-20",
+      "session_id": "g1-s1",
+      "item_id": "A01.2",
+      "modality": "speaking",
+      "activity": "MODEL",
+      "assistance": "model",
+      "result": "correct"
+    },
+    {
+      "id": "g1-s1-e3",
+      "date": "2026-12-20",
+      "session_id": "g1-s1",
+      "item_id": "A01.3",
+      "modality": "speaking",
+      "activity": "MODEL",
+      "assistance": "model",
+      "result": "correct"
+    },
+    {
+      "id": "g1-s1-e4",
+      "date": "2026-12-20",
+      "session_id": "g1-s1",
+      "item_id": "A01.1",
+      "modality": "speaking",
+      "activity": "IMITATE",
+      "assistance": "model",
+      "result": "correct"
+    },
+    {
+      "id": "g1-s1-e5",
+      "date": "2026-12-20",
+      "session_id": "g1-s1",
+      "item_id": "A01.2",
+      "modality": "speaking",
+      "activity": "IMITATE",
+      "assistance": "model",
+      "result": "correct"
+    },
+    {
+      "id": "g1-s1-e6",
+      "date": "2026-12-20",
+      "session_id": "g1-s1",
+      "item_id": "A01.3",
+      "modality": "speaking",
+      "activity": "IMITATE",
+      "assistance": "model",
+      "result": "correct"
+    },
+    {
+      "id": "g1-s1-e7",
+      "date": "2026-12-20",
+      "session_id": "g1-s1",
+      "item_id": "A01.2",
+      "modality": "speaking",
+      "activity": "RECALL",
+      "assistance": "independent",
+      "result": "inconclusive"
+    },
+    {
+      "id": "g1-s1-e8",
+      "date": "2026-12-20",
+      "session_id": "g1-s1",
+      "item_id": "A01.3",
+      "modality": "speaking",
+      "activity": "RECALL",
+      "assistance": "independent",
+      "result": "correct"
+    },
+    {
+      "id": "g1-s1-e9",
+      "date": "2026-12-20",
+      "session_id": "g1-s1",
+      "item_id": "A01.1",
+      "modality": "speaking",
+      "activity": "RECALL",
+      "assistance": "independent",
+      "result": "correct"
+    },
+    {
+      "id": "g1-s1-e10",
+      "date": "2026-12-20",
+      "session_id": "g1-s1",
+      "item_id": "A01.1",
+      "modality": "speaking",
+      "activity": "ROLEPLAY",
+      "assistance": "model",
+      "result": "inconclusive"
+    },
+    {
+      "id": "g1-s1-e11",
+      "date": "2026-12-20",
+      "session_id": "g1-s1",
+      "item_id": "A01.3",
+      "modality": "speaking",
+      "activity": "ROLEPLAY",
+      "assistance": "model",
+      "result": "correct"
+    },
+    {
+      "id": "g1-s1-e12",
+      "date": "2026-12-20",
+      "session_id": "g1-s1",
+      "item_id": "A01.2",
+      "modality": "speaking",
+      "activity": "CHECK",
+      "assistance": "independent",
+      "result": "correct"
+    }
+  ]
 }
