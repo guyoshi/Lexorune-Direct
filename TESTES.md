@@ -4,7 +4,7 @@ Cada cenário é testado no modo TESTE; marque resultados somente após confirma
 
 | Cenário | Esperado |
 |---|---|
-| Nova conversa + comando inicial | Lê estado e currículo; uma atividade imediata de A01. |
+| Nova conversa + comando inicial | Lê estado e currículo; apresenta Hello e seu significado e pede repetição, sem fazer pergunta diagnóstica ou tradução antes de ensinar. |
 | Resposta correta | Varia contexto; não repete elogio vazio. |
 | Erro ou não entendeu | Uma correção curta, apoio e nova tentativa. |
 | Parar no meio | Grava sessão aberta e próxima atividade, não marca concluída. |
