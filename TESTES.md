@@ -19,6 +19,9 @@ Cada cenário é testado no modo TESTE; marque resultados somente após confirma
 | A01 após Good morning | Ensina Goodbye, não Good night. |
 | Falha de voz/ASR | Inconclusivo; não inventa pronúncia nem marca erro. |
 | Falha de escrita GitHub | Avisa pendente; resumo copiável e sem falso sucesso. |
+| Duas expressões conflitantes em um turno | Inconclusivo; solicita uma resposta única, sem gabarito. |
+| Resposta ainda não chegou | Aguarda; não diz perfeito nem avança ou responde pelo aluno. |
+| IA diz que está salvando | Só considera sucesso com update_file e fetch_file confirmando incremento de revisão e evidências persistidas. Volta ao texto se a voz não puder escrever. |
 | Duas sessões com estado concorrente | Não sobrescreve revisão/geração alheia. |
 | Reiniciar tudo | Estado de teste vazio, geração incrementada, A01; real intacto. |
 | Uso real em repo público | Bloqueia gravação real; explica tornar privado e obter consentimento. |
