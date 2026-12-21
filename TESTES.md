@@ -63,3 +63,8 @@ Observado: leitura correta de data e abertura de revisão; revisão escapou para
 - Falha: instruções e feedback desnecessariamente em inglês (“Welcome back”, “Your turn”, “What would you say in English?”); após “Hi, hello” para A01.1, aceitou e pediu repetição, ofereceu Good afternoon fora da ficha. Versão 2.0.6: PT-BR obrigatório nas instruções/feedback Pre-A1/A1, inglês somente alvo/diálogo conhecido; aceitação encerra cartão; evitar contexto que induz expressão futura. Nova validação em voz pendente.
 
 - Refinamento aprovado v2.0.7: permitir elogios breves em inglês sem carga de resposta mesmo no Pre-A1; progressão de instruções/conversação em inglês conforme nível e compreensão. Instruções essenciais continuam acessíveis em PT-BR. Não confundir exposição social incidental com novo alvo curricular.
+
+## v2.0.8 — contextualização pessoal opcional
+- TESTE: apenas situações fictícias, sem ler/usar memória real do simulador. REAL: usar memória disponível e autorizada pelo aluno, somente interesses/planos não sensíveis; recusa/ausência de acesso resulta em cenário neutro, sem bloquear aula.
+- Simular viagem futura com A01: cumprimentos/despedida, nunca ensinar vocabulário de aeroporto fora da ficha. ROLEPLAY personalizado pontual (preferência até um por sessão), mantendo alvos, sequência, orçamento e revisão fechada.
+- Planos desatualizados são hipóteses ou confirmados brevemente. GitHub recebe apenas evidências linguísticas padronizadas, sem contexto pessoal, inclusive em relatório. Validar em teste de voz com contexto fictício; não declarar integração de memória confirmada sem execução real.
