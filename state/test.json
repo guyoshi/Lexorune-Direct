@@ -3,7 +3,7 @@
   "curriculum_version": "2.0.0",
   "mode": "TEST",
   "generation": 1,
-  "revision": 8,
+  "revision": 9,
   "next_lesson": "A02",
   "open_session": {
     "id": "g1-s2",
@@ -599,6 +599,14 @@
   "daily_review": {
     "date": "2026-12-21",
     "attempted": [],
-    "complete": false
+    "complete": false,
+    "planned": [
+      "A01.1|speaking",
+      "A01.2|speaking",
+      "A01.3|speaking",
+      "A01.1|listening",
+      "A01.2|listening",
+      "A01.3|listening"
+    ]
   }
 }
