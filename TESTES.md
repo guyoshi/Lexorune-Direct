@@ -45,3 +45,8 @@ Verificação recomendada: primeira sessão parcial, novo chat retomando, conclu
 ## Regressão 21/12/2026
 - Estado revisão 6: seis cartões da A01 devidos em 21/12; daily_review.date=20/12 complete=true. A02 foi aberta sem revisão. Falha de gate; versão 2.0.1 exige REVIEW primeiro, mesmo se sessão aberta de outro dia. Novo teste pendente.
 - A02: What's your name? exige apresentação explícita antes da pergunta avaliada; variação de nome no slot não é erro linguístico. Não atribuir domínio por imitação. Verificar leitura/escrita GitHub antes de declarar conclusão.
+
+## Regressão duração v2.0.2
+- Se A02 concluída em ~2 minutos e orçamento 20 min, não encerrar; avançar para A03 após salvar/carregar, ou aplicar repertório conhecido se ferramenta indisponível.
+- Sem relógio confiável, não confiar no número de respostas do aluno como minutos nem declarar duração; usar temporizador externo e comando de parada do aluno.
+- Revisão espaçada: primeira recuperação real ainda não confirmada em voz; testes determinísticos de código passaram, validar revisão 21/12 e datas futuras com estado persistido.
