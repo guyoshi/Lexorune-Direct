@@ -50,3 +50,6 @@ Verificação recomendada: primeira sessão parcial, novo chat retomando, conclu
 - Se A02 concluída em ~2 minutos e orçamento 20 min, não encerrar; avançar para A03 após salvar/carregar, ou aplicar repertório conhecido se ferramenta indisponível.
 - Sem relógio confiável, não confiar no número de respostas do aluno como minutos nem declarar duração; usar temporizador externo e comando de parada do aluno.
 - Revisão espaçada: primeira recuperação real ainda não confirmada em voz; testes determinísticos de código passaram, validar revisão 21/12 e datas futuras com estado persistido.
+
+## Piloto de 10 min (21/12/2026, versão 2.0.2)
+Observado: leitura correta de data e abertura de revisão; revisão escapou para A03/Where are you from, confundiu A02 com revisão devida, repetiu A01 e A02 várias vezes, anunciou consulta de horário sem hora subsequente; nenhum avanço para A03 apesar de produção competente. Estado remoto revisão 8: daily_review de hoje attempted=[], complete=false, 32 eventos, A02 LISTEN pendente, revisões da A01 não persistidas. v2.0.4 corrige lista fechada de cartões, retomada somente de etapa pendente e avanço sem retestes redundantes. Necessário salvar a sessão real e retestar; não inventar eventos.
