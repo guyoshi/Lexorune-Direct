@@ -3,7 +3,7 @@
   "curriculum_version": "2.0.0",
   "mode": "TEST",
   "generation": 1,
-  "revision": 7,
+  "revision": 8,
   "next_lesson": "A02",
   "open_session": {
     "id": "g1-s2",
@@ -597,8 +597,8 @@
   ],
   "review_policy_version": "2.0.0",
   "daily_review": {
-    "date": "2026-12-20",
+    "date": "2026-12-21",
     "attempted": [],
-    "complete": true
+    "complete": false
   }
 }
