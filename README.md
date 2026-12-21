@@ -1,5 +1,5 @@
 # Davi English — Lexorune Direct v2
-Curso oral guiado de inglês britânico com 15 módulos Pre-A1–B2, 568 fichas, 2674 alvos. 15–20 minutos por sessão, revisão espaçada e memória por modalidade. Começar sem menus.
+Curso oral guiado de inglês britânico com 15 módulos Pre-A1–B2, 568 fichas, 2674 alvos. 15–20 minutos por sessão, revisão espaçada, memória por modalidade e perfil adaptativo de dificuldades (erros recentes, em recuperação, superados e reincidências). Começar sem menus.
 
 **Nova conversa TESTE:** “Consulte https://github.com/guyoshi/davienglish, leia INSTANT.md, carregue state/test.json e apenas a ficha ativa conforme o cálculo de bloco/linha. Continue exatamente de onde parei, sem recapitulações. Modo TESTE.” Em seguida, ativar voz. Se preferir texto de preparação: peça confirmar somente ID da aula sem listar respostas.
 **Ao terminar:** “Salvar aula e confirmar gravação no GitHub” (em texto se voz não salvar).

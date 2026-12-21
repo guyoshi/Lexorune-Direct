@@ -1,5 +1,5 @@
 import assert from 'node:assert/strict';
-import {due,schedule,upsert} from './review.mjs';
+import {due,schedule,upsert,trackDifficulties} from './review.mjs';
 const e={item_id:'A01.1',modality:'speaking',date:'2026-12-20',activity:'RECALL',assistance:'independent',result:'correct'};
 let a=schedule(null,e);assert.equal(a.due_date,'2026-12-21');assert.equal(a.interval_days,1);
 let b=schedule(a,e);assert.equal(b.due_date,a.due_date);
@@ -7,4 +7,30 @@ let c=schedule(a,{...e,date:'2026-12-21',activity:'REVIEW'});assert.equal(c.inte
 let d=schedule(c,{...e,date:'2026-12-24',activity:'REVIEW',result:'incorrect'});assert.equal(d.priority,1);assert.equal(d.interval_days,1);
 let f=schedule(d,{...e,date:'2026-12-25',activity:'REVIEW',result:'inconclusive'});assert.equal(f.priority,1);assert.equal(f.interval_days,1);assert.equal(f.due_date,'2026-12-26');
 let q=upsert([],e);q=upsert(q,{...e,modality:'listening'});q=upsert(q,e);assert.equal(q.length,2);
-assert.equal(due(q,'2026-12-20').length,0);assert.equal(due(q,'2026-12-21',['A01.1|speaking']).length,1);assert.equal(due(q,'2026-12-21',[],1).length,1);console.log('review tests passed');
+assert.equal(due(q,'2026-12-20').length,0);assert.equal(due(q,'2026-12-21',['A01.1|speaking']).length,1);assert.equal(due(q,'2026-12-21',[],1).length,1);
+
+const err={...e,result:'incorrect',difficulty_code:'word_order'};
+const k='A01.1|speaking|word_order';
+let diff=trackDifficulties({},err);assert.equal(diff[k].status,'watch');
+diff=trackDifficulties(diff,err);assert.equal(diff[k].error_days,1);
+diff=trackDifficulties(diff,{...err,date:'2026-12-21'});assert.equal(diff[k].status,'active');
+const ok={...e,checked_difficulty_codes:['word_order']};
+diff=trackDifficulties(diff,{...ok,date:'2026-12-21'});assert.equal(diff[k].success_dates.length,0);
+diff=trackDifficulties(diff,{...ok,date:'2026-12-22'});assert.equal(diff[k].status,'improving');
+diff=trackDifficulties(diff,{...ok,date:'2026-12-22'});assert.equal(diff[k].success_dates.length,1);
+diff=trackDifficulties(diff,{...ok,date:'2026-12-23',assistance:'model'});assert.equal(diff[k].success_dates.length,1);
+diff=trackDifficulties(diff,{...ok,date:'2026-12-23',result:'inconclusive'});assert.equal(diff[k].success_dates.length,1);
+diff=trackDifficulties(diff,{...ok,date:'2026-12-23',modality:'listening'});assert.equal(diff[k].success_dates.length,1);
+diff=trackDifficulties(diff,{...ok,date:'2026-12-23',checked_difficulty_codes:[]});assert.equal(diff[k].success_dates.length,1);
+diff=trackDifficulties(diff,{...ok,date:'2026-12-25'});assert.equal(diff[k].success_dates.length,2);
+diff=trackDifficulties(diff,{...ok,date:'2026-12-28'});assert.equal(diff[k].status,'resolved');assert.equal(diff[k].resolved_date,'2026-12-28');
+assert.equal(trackDifficulties(diff,{...err,date:'2026-12-30'})[k].status,'active');
+assert.equal(trackDifficulties(diff,{...err,date:'2026-12-30'})[k].recurrences,1);
+assert.equal(Object.keys(trackDifficulties({}, {...err,difficulty_code:'pronunciation'})).length,0);
+assert.equal(Object.keys(trackDifficulties({}, {...err,difficulty_code:'pronunciation',evidence:'audio'})).length,1);
+const competing=[{...q[0],modality:'speaking',item_id:'A01.2',priority:1},{...q[0],modality:'speaking',item_id:'A01.1',priority:0}];
+const active=trackDifficulties(diff,{...err,date:'2026-12-30'});
+assert.equal(due(competing,'2026-12-21',[],1,active)[0].item_id,'A01.1');
+assert.equal(due(competing,'2026-12-20',[],2,active).length,0);
+assert.equal(due(competing,'2026-12-21',[],1,diff)[0].item_id,'A01.2');
+console.log('review and adaptive difficulty tests passed');

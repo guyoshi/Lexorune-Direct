@@ -53,3 +53,7 @@ Verificação recomendada: primeira sessão parcial, novo chat retomando, conclu
 
 ## Piloto de 10 min (21/12/2026, versão 2.0.2)
 Observado: leitura correta de data e abertura de revisão; revisão escapou para A03/Where are you from, confundiu A02 com revisão devida, repetiu A01 e A02 várias vezes, anunciou consulta de horário sem hora subsequente; nenhum avanço para A03 apesar de produção competente. Estado remoto revisão 8: daily_review de hoje attempted=[], complete=false, 32 eventos, A02 LISTEN pendente, revisões da A01 não persistidas. v2.0.4 corrige lista fechada de cartões, retomada somente de etapa pendente e avanço sem retestes redundantes. Necessário salvar a sessão real e retestar; não inventar eventos.
+
+## v2.0.5 — dificuldades adaptativas
+- Primeiro erro confirmado fica watch; erro repetido no mesmo dia não torna recorrente; dias distintos tornam active. Acerto com modelo/ASR inconclusivo/outra modalidade/acerto sem testar o contraste não altera a recuperação. Três acertos independentes em datas distintas e >=7 dias desde último erro tornam resolved, retirando prioridade; novo erro reativa. Cartões ativos só ganham prioridade se devidos, respeitando seleção fechada e orçamento. Pronúncia sem acesso acústico não é erro registrado. Reset limpa difficulties, não afeta REAL.
+- Referência JS: 34 assertivas executadas em ambiente JS (incluindo os 13 testes anteriores); teste humano de gravação e retomada do perfil em Instant/voz ainda pendente. Estado anterior preservado, não inferir erros a partir de transcrição retrospectiva.
