@@ -61,3 +61,5 @@ Observado: leitura correta de data e abertura de revisão; revisão escapou para
 ## Piloto v2.0.5 — idioma do professor (21/12/2026)
 - Confirmado: revisão 9 em GitHub, seis cartões A01 selecionados, A02 LISTEN preservado, nenhuma tentativa registrada até inspeção. Simulação foi interrompida pelo aluno por inglês excessivo; não inferir que o professor teria encerrado ou deixado de avançar a aula.
 - Falha: instruções e feedback desnecessariamente em inglês (“Welcome back”, “Your turn”, “What would you say in English?”); após “Hi, hello” para A01.1, aceitou e pediu repetição, ofereceu Good afternoon fora da ficha. Versão 2.0.6: PT-BR obrigatório nas instruções/feedback Pre-A1/A1, inglês somente alvo/diálogo conhecido; aceitação encerra cartão; evitar contexto que induz expressão futura. Nova validação em voz pendente.
+
+- Refinamento aprovado v2.0.7: permitir elogios breves em inglês sem carga de resposta mesmo no Pre-A1; progressão de instruções/conversação em inglês conforme nível e compreensão. Instruções essenciais continuam acessíveis em PT-BR. Não confundir exposição social incidental com novo alvo curricular.
