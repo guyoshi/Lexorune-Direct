@@ -41,3 +41,7 @@ Verificação recomendada: primeira sessão parcial, novo chat retomando, conclu
 - A01 em reset: praticar 15–20 min com compreensão, recuperação e conversação, não só três imitações. Não introduzir A03 durante A01/A02. Sem relógio não inventar duração. Aulas rápidas: aplicação adicional, depois ficha seguinte se houver tempo e conclusão gravada.
 - Revisão: testar primeiro acerto +1 dia, segundo em dia devido +3, depois +7, erro +1, ambíguo sem penalização, uma modalidade não credita outra, mesmo dia não aumenta intervalo, retomar sem aquecimento duplicado. Se voz não salva, confirmar pelo chat textual.
 - Novo estado v2 preserva A01 concluída e A02 próxima do piloto; escuta pendente. Reset restaura A01 e versão 2.0.0; repositório real vazio. Testes humanos de duração, fluência e uso auditivo continuam pendentes.
+
+## Regressão 21/12/2026
+- Estado revisão 6: seis cartões da A01 devidos em 21/12; daily_review.date=20/12 complete=true. A02 foi aberta sem revisão. Falha de gate; versão 2.0.1 exige REVIEW primeiro, mesmo se sessão aberta de outro dia. Novo teste pendente.
+- A02: What's your name? exige apresentação explícita antes da pergunta avaliada; variação de nome no slot não é erro linguístico. Não atribuir domínio por imitação. Verificar leitura/escrita GitHub antes de declarar conclusão.
