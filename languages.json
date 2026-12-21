@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "default_language": "en-GB",
+  "languages": {
+    "en-GB": {
+      "status": "available",
+      "name": "Inglês britânico",
+      "curriculum_version": "2.0.0",
+      "first_lesson": "A01",
+      "card_directory": "cards",
+      "cards_per_block": 6,
+      "index": "CURRICULO.md"
+    },
+    "es-ES": {
+      "status": "planned",
+      "name": "Espanhol da Espanha"
+    }
+  }
+}

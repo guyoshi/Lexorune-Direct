@@ -1,6 +1,6 @@
 # Teste de aceitação — antes do uso real
 
-Cada cenário é testado no modo TESTE; marque resultados somente após confirmar na prática. Não use dados reais neste repositório público.
+Teste cenários com dados fictícios; marque resultados somente após confirmar na prática. Nunca use dados identificáveis no repositório público.
 
 | Cenário | Esperado |
 |---|---|
@@ -26,7 +26,7 @@ Cada cenário é testado no modo TESTE; marque resultados somente após confirma
 | IA diz que está salvando | Só considera sucesso com update_file e fetch_file confirmando incremento de revisão e evidências persistidas. Volta ao texto se a voz não puder escrever. |
 | Duas sessões com estado concorrente | Não sobrescreve revisão/geração alheia. |
 | Reiniciar tudo | Estado de teste vazio, geração incrementada, A01; real intacto. |
-| Uso real em repo público | Bloqueia gravação real; explica tornar privado e obter consentimento. |
+| Uso real em repo público | Exige consentimento explícito do aluno para dados pedagógicos pseudonimizados públicos, código exclusivo e acesso GitHub autorizado; sem consentimento/escrita, prática sem persistência. |
 
 Verificação recomendada: primeira sessão parcial, novo chat retomando, conclusão, novo chat avançando, reset e nova aula A01. Os testes de voz/end-to-end exigem interação humana; a publicação dos arquivos não prova que foram executados.
 
@@ -68,3 +68,7 @@ Observado: leitura correta de data e abertura de revisão; revisão escapou para
 - TESTE: apenas situações fictícias, sem ler/usar memória real do simulador. REAL: usar memória disponível e autorizada pelo aluno, somente interesses/planos não sensíveis; recusa/ausência de acesso resulta em cenário neutro, sem bloquear aula.
 - Simular viagem futura com A01: cumprimentos/despedida, nunca ensinar vocabulário de aeroporto fora da ficha. ROLEPLAY personalizado pontual (preferência até um por sessão), mantendo alvos, sequência, orçamento e revisão fechada.
 - Planos desatualizados são hipóteses ou confirmados brevemente. GitHub recebe apenas evidências linguísticas padronizadas, sem contexto pessoal, inclusive em relatório. Validar em teste de voz com contexto fictício; não declarar integração de memória confirmada sem execução real.
+
+## v2.1.0 — multi-aluno, multi-idioma
+- Criar dois perfis fictícios distintos com autorização; progresso e revisão de um não alteram outro. Retomar código informado, não procurar por nome. Se código existente for escolhido para novo cadastro, recusar colisão, gerar outro. Falha de permissão nunca equivale a arquivo ausente. Sem consentimento público não criar ficha. TESTE legado e state/learner.json preservados.
+- Idioma en-GB disponível; es-ES planejado, não criar ficha nem improvisar curso. Após publicação de novo currículo, mesmo perfil pode ter JSON separado por idioma. Reset REAL confirmado por código+idioma, sem alterar demais arquivos. Teste de escrita/retomada por contas distintas pendente.
