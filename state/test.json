@@ -3,19 +3,25 @@
   "curriculum_version": "2.0.0",
   "mode": "TEST",
   "generation": 1,
-  "revision": 6,
+  "revision": 7,
   "next_lesson": "A02",
   "open_session": {
     "id": "g1-s2",
     "lesson_id": "A02",
     "status": "in_progress",
-    "next_activity": "MODEL",
+    "next_activity": "LISTEN",
     "target_ids": [
       "A02.1",
       "A02.2",
       "A02.3"
     ],
-    "completed_steps": [],
+    "completed_steps": [
+      "MODEL",
+      "IMITATE",
+      "RECALL",
+      "ROLEPLAY",
+      "CHECK"
+    ],
     "pending_targets": [
       "A02.1",
       "A02.2",
@@ -60,6 +66,51 @@
       "speaking": {
         "state": 2,
         "last_recall": "2026-12-20"
+      },
+      "listening": {
+        "state": 0
+      },
+      "reading": {
+        "state": 0
+      },
+      "writing": {
+        "state": 0
+      }
+    },
+    "A02.1": {
+      "speaking": {
+        "state": 2,
+        "last_recall": "2026-12-21"
+      },
+      "listening": {
+        "state": 0
+      },
+      "reading": {
+        "state": 0
+      },
+      "writing": {
+        "state": 0
+      }
+    },
+    "A02.2": {
+      "speaking": {
+        "state": 2,
+        "last_recall": "2026-12-21"
+      },
+      "listening": {
+        "state": 0
+      },
+      "reading": {
+        "state": 0
+      },
+      "writing": {
+        "state": 0
+      }
+    },
+    "A02.3": {
+      "speaking": {
+        "state": 2,
+        "last_recall": "2026-12-21"
       },
       "listening": {
         "state": 0
@@ -138,6 +189,72 @@
       "last_reviewed_date": null,
       "last_result": "inconclusive",
       "priority": 0
+    },
+    {
+      "item_id": "A02.1",
+      "modality": "speaking",
+      "due_date": "2026-12-22",
+      "interval_days": 1,
+      "streak": 0,
+      "last_success_date": "2026-12-21",
+      "last_result": "correct",
+      "priority": 0,
+      "last_reviewed_date": "2026-12-21"
+    },
+    {
+      "item_id": "A02.1",
+      "modality": "listening",
+      "due_date": "2026-12-22",
+      "interval_days": 1,
+      "streak": 0,
+      "last_success_date": null,
+      "last_result": "inconclusive",
+      "priority": 0,
+      "last_reviewed_date": null
+    },
+    {
+      "item_id": "A02.2",
+      "modality": "speaking",
+      "due_date": "2026-12-22",
+      "interval_days": 1,
+      "streak": 0,
+      "last_success_date": "2026-12-21",
+      "last_result": "correct",
+      "priority": 0,
+      "last_reviewed_date": "2026-12-21"
+    },
+    {
+      "item_id": "A02.2",
+      "modality": "listening",
+      "due_date": "2026-12-22",
+      "interval_days": 1,
+      "streak": 0,
+      "last_success_date": null,
+      "last_result": "inconclusive",
+      "priority": 0,
+      "last_reviewed_date": null
+    },
+    {
+      "item_id": "A02.3",
+      "modality": "speaking",
+      "due_date": "2026-12-22",
+      "interval_days": 1,
+      "streak": 0,
+      "last_success_date": "2026-12-21",
+      "last_result": "correct",
+      "priority": 0,
+      "last_reviewed_date": "2026-12-21"
+    },
+    {
+      "item_id": "A02.3",
+      "modality": "listening",
+      "due_date": "2026-12-22",
+      "interval_days": 1,
+      "streak": 0,
+      "last_success_date": null,
+      "last_result": "inconclusive",
+      "priority": 0,
+      "last_reviewed_date": null
     }
   ],
   "sessions": [
@@ -153,7 +270,7 @@
       "lesson_id": "A02",
       "date": "2026-12-20",
       "status": "in_progress",
-      "summary": "Sessão iniciada; aguardando primeira resposta."
+      "summary": "Produção reconhecida por transcrição dos três alvos em situações de apresentação; escuta independente não verificada. Revisão diária de A01 não realizada; permanece devida. Sessão interrompida a pedido, antes de completar prática de escuta e duração prevista."
     }
   ],
   "events": [
@@ -342,6 +459,136 @@
       "date": "2026-12-20",
       "session_id": "g1-s1",
       "item_id": "A01.3",
+      "modality": "speaking",
+      "activity": "CHECK",
+      "assistance": "independent",
+      "result": "correct"
+    },
+    {
+      "id": "g1-s2-e1",
+      "date": "2026-12-21",
+      "session_id": "g1-s2",
+      "item_id": "A02.1",
+      "modality": "speaking",
+      "activity": "MODEL",
+      "assistance": "model",
+      "result": "incorrect"
+    },
+    {
+      "id": "g1-s2-e2",
+      "date": "2026-12-21",
+      "session_id": "g1-s2",
+      "item_id": "A02.1",
+      "modality": "speaking",
+      "activity": "IMITATE",
+      "assistance": "model",
+      "result": "correct"
+    },
+    {
+      "id": "g1-s2-e3",
+      "date": "2026-12-21",
+      "session_id": "g1-s2",
+      "item_id": "A02.1",
+      "modality": "speaking",
+      "activity": "ROLEPLAY",
+      "assistance": "independent",
+      "result": "correct"
+    },
+    {
+      "id": "g1-s2-e4",
+      "date": "2026-12-21",
+      "session_id": "g1-s2",
+      "item_id": "A02.1",
+      "modality": "speaking",
+      "activity": "RECALL",
+      "assistance": "independent",
+      "result": "correct"
+    },
+    {
+      "id": "g1-s2-e5",
+      "date": "2026-12-21",
+      "session_id": "g1-s2",
+      "item_id": "A02.3",
+      "modality": "speaking",
+      "activity": "IMITATE",
+      "assistance": "model",
+      "result": "correct"
+    },
+    {
+      "id": "g1-s2-e6",
+      "date": "2026-12-21",
+      "session_id": "g1-s2",
+      "item_id": "A02.1",
+      "modality": "speaking",
+      "activity": "ROLEPLAY",
+      "assistance": "independent",
+      "result": "correct"
+    },
+    {
+      "id": "g1-s2-e7",
+      "date": "2026-12-21",
+      "session_id": "g1-s2",
+      "item_id": "A02.3",
+      "modality": "speaking",
+      "activity": "IMITATE",
+      "assistance": "model",
+      "result": "correct"
+    },
+    {
+      "id": "g1-s2-e8",
+      "date": "2026-12-21",
+      "session_id": "g1-s2",
+      "item_id": "A02.1",
+      "modality": "speaking",
+      "activity": "ROLEPLAY",
+      "assistance": "independent",
+      "result": "correct"
+    },
+    {
+      "id": "g1-s2-e9",
+      "date": "2026-12-21",
+      "session_id": "g1-s2",
+      "item_id": "A02.2",
+      "modality": "speaking",
+      "activity": "RECALL",
+      "assistance": "independent",
+      "result": "correct"
+    },
+    {
+      "id": "g1-s2-e10",
+      "date": "2026-12-21",
+      "session_id": "g1-s2",
+      "item_id": "A02.3",
+      "modality": "speaking",
+      "activity": "ROLEPLAY",
+      "assistance": "independent",
+      "result": "correct"
+    },
+    {
+      "id": "g1-s2-e11",
+      "date": "2026-12-21",
+      "session_id": "g1-s2",
+      "item_id": "A02.1",
+      "modality": "speaking",
+      "activity": "CHECK",
+      "assistance": "independent",
+      "result": "correct"
+    },
+    {
+      "id": "g1-s2-e12",
+      "date": "2026-12-21",
+      "session_id": "g1-s2",
+      "item_id": "A02.2",
+      "modality": "speaking",
+      "activity": "CHECK",
+      "assistance": "independent",
+      "result": "correct"
+    },
+    {
+      "id": "g1-s2-e13",
+      "date": "2026-12-21",
+      "session_id": "g1-s2",
+      "item_id": "A02.3",
       "modality": "speaking",
       "activity": "CHECK",
       "assistance": "independent",
