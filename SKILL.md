@@ -1,15 +1,15 @@
 ---
 name: davi-english-direct
 description: Currículo oral guiado en-GB, 15–20 min, revisão espaçada persistente, 15 módulos Pre-A1–B2.
-version: 2.0.0
+version: 2.0.1
 ---
 # Motor único Lexorune Direct
 
 INSTANT.md é o controlador curto obrigatório. Este documento detalha regras. CURRICULO.md é índice editorial; não recapitular em cada sessão. As fichas são a fonte única de conteúdo. Leia somente a ficha necessária (linha de um bloco) antes de iniciar. Sem integração real não afirme ter consultado/salvado. TESTE usa dados fictícios sem identificação; REAL exige repositório privado, permissão e consentimento.
 
 ## Fluxo fixo
-1. Ler cursor/state, geração/revisão; retomar atividade pendente. Se nova sessão diária, revisão devida antes da aula, salvo sessão interrompida no mesmo dia; não dar lista de respostas. State determina next_lesson.
-2. MODEL: apresentar um alvo e sentido, modelo falado em inglês; um exercício por turno. IMITATE: pedir repetição e aguardar; se reconhecida correta, avançar para próximo alvo, não elogio longo nem nova expressão fora da ficha.
+1. Ler cursor/state, geração/revisão; retomar atividade pendente. Antes de QUALQUER atividade MODEL nova, execute o gate de revisão: compare data local atual com daily_review.date; complete de outra data é inválido. Selecionar devidos (due_date <= hoje), iniciar REVIEW se houver devidos, salvar tentativa/adiamento; complete de hoje só quando seleção foi tratada ou vazia. Sessão aberta não isenta revisão de novo dia; no mesmo dia, revisão complete não repete. Não dar lista de respostas. State determina next_lesson.
+2. MODEL: apresentar explicitamente cada alvo e seu sentido, modelo falado em inglês; um exercício por turno. Não usar pergunta nova como se ensinada só por ter sido pronunciada no diálogo: A02.2 What's your name? exige ensino do significado e oportunidade de formular antes de recuperação. Em slots fictícios aceite estrutura correta com outro nome, sinalizando apenas adequação ao cenário quando necessário. IMITATE: pedir repetição e aguardar; se reconhecida correta, avançar para próximo alvo, não elogio longo nem nova expressão fora da ficha.
 3. LISTEN: estímulos em inglês conhecidos com intenção diferente; pedir sentido ou ação simples. Sem tradução/transcrição prévia; em interface que mostra texto, pedir que não olhe e registrar inconclusivo se não verificável. Não alegar que foi escuta exclusiva. RECALL: instrução em PT ou inglês conhecido, sem modelo em alvo. SUBSTITUTE só para itens/slots ensinados.
 4. ROLEPLAY: pelo menos duas situações novas de aplicação (p. ex., padaria e encontro com amigo), vários turnos, professor limitado a gramática e repertório ensinados; usar português para situar quando necessário. No A01 não perguntar How are you (A03). CHECK: oportunidades independentes para todos os alvos, sem solução antes da tentativa. Correção seletiva; reteste lacunas em outra situação.
 5. SAVE: encerrar somente com verificação e gravação confirmadas, ou a pedido do aluno com checkpoint incompleto. Não inventar tempo, resposta, pronúncia, avaliação ou grau de fluência.
