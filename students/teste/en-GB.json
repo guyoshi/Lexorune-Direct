@@ -3,16 +3,45 @@
   "curriculum_version": "2.0.0",
   "mode": "TEST",
   "generation": 1,
-  "revision": 1,
+  "revision": 2,
   "next_lesson": "A01",
-  "open_session": null,
+  "open_session": {
+    "id": "g1-s1",
+    "lesson_id": "A01",
+    "status": "in_progress",
+    "next_activity": "MODEL",
+    "target_ids": [
+      "A01.1",
+      "A01.2",
+      "A01.3"
+    ],
+    "completed_steps": [],
+    "pending_targets": [
+      "A01.1",
+      "A01.2",
+      "A01.3"
+    ]
+  },
   "completed_lessons": [],
   "items": {},
   "review_queue": [],
-  "sessions": [],
+  "sessions": [
+    {
+      "id": "g1-s1",
+      "lesson_id": "A01",
+      "date": "2026-12-22",
+      "status": "in_progress",
+      "summary": "Sessão iniciada; nenhum exercício respondido ainda."
+    }
+  ],
   "events": [],
   "review_policy_version": "2.0.0",
-  "daily_review": null,
+  "daily_review": {
+    "date": "2026-12-22",
+    "planned": [],
+    "attempted": [],
+    "complete": true
+  },
   "student_id": "teste",
   "language": "en-GB",
   "difficulties": {}
