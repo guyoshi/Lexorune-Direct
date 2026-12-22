@@ -1,10 +1,10 @@
 {
-  "version": "2.0.0",
-  "lessons": 568,
-  "cardsFiles": 95,
+  "version": "2.1.0",
+  "lessons": 583,
+  "cardsFiles": 98,
   "sourcePhases": 134,
-  "targets": 2674,
-  "distinctNormalizedForms": 2642,
+  "targets": 2718,
+  "distinctNormalizedForms": 2685,
   "ledgerFormsImported": 1491,
   "ledgerMissing": [],
   "priority100Missing": [],
@@ -20,9 +20,10 @@
       "phaseCount": 12,
       "first": "A01",
       "last": "A49",
-      "lessons": 49,
-      "targets": 175,
-      "checkpoints": 2
+      "lessons": 64,
+      "targets": 219,
+      "checkpoints": 3,
+      "additionalRange": "A569–A583"
     },
     {
       "module": 2,
@@ -180,5 +181,34 @@
     }
   ],
   "maxCardChars": 1457,
-  "checkpoints": 16
+  "checkpoints": 17,
+  "core_route": [
+    "A01",
+    "A02",
+    "A03",
+    "A04",
+    "A05",
+    "A569",
+    "A570",
+    "A10",
+    "A571",
+    "A572",
+    "A573",
+    "A574",
+    "A575",
+    "A33",
+    "A576",
+    "A577",
+    "A24",
+    "A40",
+    "A44",
+    "A22",
+    "A578",
+    "A579",
+    "A580",
+    "A581",
+    "A582",
+    "A583"
+  ],
+  "route_version": "2.1.0"
 }

@@ -75,3 +75,8 @@ Observado: leitura correta de data e abertura de revisão; revisão escapou para
 
 ## v2.1.1 — perfil fictício reservado
 - Novo teste começa A01, generation=1, revision=1, sem eventos/revisões/itens. Comando modo TESTE ou código teste abre students/teste/en-GB.json; antiga state/test.json permanece histórico somente leitura. Retomar em outro dispositivo pelo código teste; conferir aluno, idioma, aula e revisão. Reset explícito só no perfil teste; não altera histórico ou estado real. Cadastro real nunca usa código teste. Teste de escrita/retomada por outra conta ou dispositivo continua pendente.
+
+## v2.2.0 — tempo e progressão comunicativa
+- A01 após Hello/Good morning/Goodbye imitados: primeira pergunta de LISTEN sem tradução, depois recuperação e diálogo apenas de A01; não perguntar se ainda tem tempo, não ensinar How are you. Só avançar depois de CHECK independente e evidência auditiva tratada. A05 → A569 (não A06), A583 → A06, seguir next. Estado legado conserva evidências e atualiza currículo na próxima gravação.
+- Relógio real: iniciar silenciosamente e comparar ao terminar revisão e cada ficha; com mais de 5 min avançar automaticamente; 2–5 min avisar uma vez; últimos 2 min salvar. Sem relógio: temporizador externo uma vez e seguir até comando de parada, sem interrupções de “ainda tem tempo?”. Não inventar hora. Voz sem escrita mas leitura disponível continua com checkpoint pendente em memória; salvar no texto ao final. Testes humanos pendentes.
+- Piloto 22/12: aluno respondeu às três imitações A01 e IA perguntou tempo, depois antecipou How are you/I'm fine; registro remoto somente abertura, sem evidência de exercícios. Não atribuir conclusão retrospectivamente.

@@ -5,11 +5,13 @@
     "en-GB": {
       "status": "available",
       "name": "Inglês britânico",
-      "curriculum_version": "2.0.0",
+      "curriculum_version": "2.1.0",
       "first_lesson": "A01",
       "card_directory": "cards",
       "cards_per_block": 6,
-      "index": "CURRICULO.md"
+      "index": "CURRICULO.md",
+      "route": "route.json",
+      "card_count": 583
     },
     "es-ES": {
       "status": "planned",
