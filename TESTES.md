@@ -72,3 +72,6 @@ Observado: leitura correta de data e abertura de revisão; revisão escapou para
 ## v2.1.0 — multi-aluno, multi-idioma
 - Criar dois perfis fictícios distintos com autorização; progresso e revisão de um não alteram outro. Retomar código informado, não procurar por nome. Se código existente for escolhido para novo cadastro, recusar colisão, gerar outro. Falha de permissão nunca equivale a arquivo ausente. Sem consentimento público não criar ficha. TESTE legado e state/learner.json preservados.
 - Idioma en-GB disponível; es-ES planejado, não criar ficha nem improvisar curso. Após publicação de novo currículo, mesmo perfil pode ter JSON separado por idioma. Reset REAL confirmado por código+idioma, sem alterar demais arquivos. Teste de escrita/retomada por contas distintas pendente.
+
+## v2.1.1 — perfil fictício reservado
+- Novo teste começa A01, generation=1, revision=1, sem eventos/revisões/itens. Comando modo TESTE ou código teste abre students/teste/en-GB.json; antiga state/test.json permanece histórico somente leitura. Retomar em outro dispositivo pelo código teste; conferir aluno, idioma, aula e revisão. Reset explícito só no perfil teste; não altera histórico ou estado real. Cadastro real nunca usa código teste. Teste de escrita/retomada por outra conta ou dispositivo continua pendente.

@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "curriculum_version": "2.0.0",
+  "mode": "TEST",
+  "generation": 1,
+  "revision": 1,
+  "next_lesson": "A01",
+  "open_session": null,
+  "completed_lessons": [],
+  "items": {},
+  "review_queue": [],
+  "sessions": [],
+  "events": [],
+  "review_policy_version": "2.0.0",
+  "daily_review": null,
+  "student_id": "teste",
+  "language": "en-GB",
+  "difficulties": {}
+}
