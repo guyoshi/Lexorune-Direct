@@ -1,0 +1,177 @@
+{
+  "version": "1.0.0",
+  "language": "es-ES",
+  "source": "guyoshi/Lexorune main",
+  "sourceWorlds": 15,
+  "sourcePhases": 136,
+  "lessons": 586,
+  "cardsFiles": 98,
+  "targets": 2454,
+  "distinctNormalizedForms": 2330,
+  "ledgerFormsImported": 1496,
+  "ledgerMissing": [],
+  "priority100Missing": [],
+  "anchorsMissing": [],
+  "supplementMissing": [],
+  "reviewRefsUnavailable": [],
+  "core_count": 26,
+  "checkpoints": 27,
+  "modules": [
+    {
+      "module": 1,
+      "name": "Ilha das Primeiras Palavras",
+      "level": "Pre-A1",
+      "phaseCount": 12,
+      "first": "S01",
+      "last": "S105",
+      "lessons": 105,
+      "targets": 353
+    },
+    {
+      "module": 2,
+      "name": "Vila das Conexões",
+      "level": "A1",
+      "phaseCount": 10,
+      "first": "S106",
+      "last": "S164",
+      "lessons": 59,
+      "targets": 281
+    },
+    {
+      "module": 3,
+      "name": "Floresta da Rotina",
+      "level": "A1",
+      "phaseCount": 9,
+      "first": "S165",
+      "last": "S209",
+      "lessons": 45,
+      "targets": 206
+    },
+    {
+      "module": 4,
+      "name": "Cidade das Possibilidades",
+      "level": "A1",
+      "phaseCount": 9,
+      "first": "S210",
+      "last": "S252",
+      "lessons": 43,
+      "targets": 191
+    },
+    {
+      "module": 5,
+      "name": "Deserto dos Exploradores",
+      "level": "A1",
+      "phaseCount": 8,
+      "first": "S253",
+      "last": "S284",
+      "lessons": 32,
+      "targets": 132
+    },
+    {
+      "module": 6,
+      "name": "Montanhas do Tempo",
+      "level": "A2",
+      "phaseCount": 9,
+      "first": "S285",
+      "last": "S318",
+      "lessons": 34,
+      "targets": 153
+    },
+    {
+      "module": 7,
+      "name": "Portal do Amanhã",
+      "level": "A2",
+      "phaseCount": 8,
+      "first": "S319",
+      "last": "S345",
+      "lessons": 27,
+      "targets": 108
+    },
+    {
+      "module": 8,
+      "name": "Oceano das Conversas",
+      "level": "A2",
+      "phaseCount": 8,
+      "first": "S346",
+      "last": "S371",
+      "lessons": 26,
+      "targets": 118
+    },
+    {
+      "module": 9,
+      "name": "Reino da Independência",
+      "level": "A2",
+      "phaseCount": 9,
+      "first": "S372",
+      "last": "S401",
+      "lessons": 30,
+      "targets": 127
+    },
+    {
+      "module": 10,
+      "name": "Vale dos Caminhos",
+      "level": "B1",
+      "phaseCount": 10,
+      "first": "S402",
+      "last": "S435",
+      "lessons": 34,
+      "targets": 150
+    },
+    {
+      "module": 11,
+      "name": "Ruínas das Memórias",
+      "level": "B1",
+      "phaseCount": 9,
+      "first": "S436",
+      "last": "S465",
+      "lessons": 30,
+      "targets": 127
+    },
+    {
+      "module": 12,
+      "name": "Porto dos Encontros",
+      "level": "B1",
+      "phaseCount": 9,
+      "first": "S466",
+      "last": "S497",
+      "lessons": 32,
+      "targets": 133
+    },
+    {
+      "module": 13,
+      "name": "Cidade das Invenções",
+      "level": "B2",
+      "phaseCount": 9,
+      "first": "S498",
+      "last": "S527",
+      "lessons": 30,
+      "targets": 129
+    },
+    {
+      "module": 14,
+      "name": "Ilhas do Debate",
+      "level": "B2",
+      "phaseCount": 8,
+      "first": "S528",
+      "last": "S553",
+      "lessons": 26,
+      "targets": 113
+    },
+    {
+      "module": 15,
+      "name": "Observatório das Ideias",
+      "level": "B2",
+      "phaseCount": 9,
+      "first": "S554",
+      "last": "S586",
+      "lessons": 33,
+      "targets": 133
+    }
+  ],
+  "expressionExtrasMissing": [],
+  "islandCanonicalBankRows": 121,
+  "islandCanonicalBankAdded": 58,
+  "islandCanonicalBankEnriched": 63,
+  "islandCanonicalBankMissing": [],
+  "sourceRevision": "057aef1a5e6b92591bc9850d2b545f2f03888672"
+}

@@ -89,3 +89,8 @@ Observado: leitura correta de data e abertura de revisão; revisão escapou para
 ## v2.2.2 — prazo na fronteira do bloco (substitui regra de interrupção por tempo da v2.2.1)
 - Aos 18 min com ficha em curso, avisar uma vez e concluir CHECK mesmo que passe de 20; SAVE automático confirmado, sem abrir next. Aos 18 min sem ficha ativa, salvar/encerrar sem abrir outra. Se prazo chega na revisão, deferir pendentes e fechar.
 - Sem relógio, “Tempo acabou” durante ficha = terminar ficha e salvar; não pedir novo comando. “Por hoje chega”/“pare agora” = parar imediatamente, salvar fatos, marcar restart_required e não concluir nem avançar ficha; próxima sessão após revisão devida repete desde início, com novo ID de sessão, sem duplicar crédito/eventos. Queda técnica sem pedido explícito = checkpoint normal. Testar ambos os casos em voz; ainda pendentes.
+
+## v2.3.0 — espanhol es-ES
+- Novo curso: 15 mundos, 136 fases, 586 fichas, 2454 alvos; S01–S26 núcleo. S01 só Hola/Buenos días/Adiós; depois LISTEN/RECALL/ROLEPLAY/CHECK, não antecipar Cómo estás (S03). Instruções PT-BR início, breve elogio ¡Muy bien!, conversação gradualmente ES.
+- Mesmo código (teste ou REAL) em idiomas distintos: carregar somente students/CODIGO/es-ES.json para espanhol, S01 inicial, mesma revisão e dificuldades, nenhum efeito em en-GB.json. Reset ES preserva EN. S07 = es-ES/cards/block-002.jsonl linha 1; prefixo A em ES é erro de integridade. Prazo e parada explícita iguais v2.2.2.
+- Validação de importação e estrutura automatizada; condução em voz, gravação e retenção longitudinal não testadas ainda.

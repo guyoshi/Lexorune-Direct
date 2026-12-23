@@ -11,11 +11,21 @@
       "cards_per_block": 6,
       "index": "CURRICULO.md",
       "route": "route.json",
-      "card_count": 583
+      "card_count": 583,
+      "id_prefix": "A"
     },
     "es-ES": {
-      "status": "planned",
-      "name": "Espanhol da Espanha"
+      "status": "available",
+      "name": "Espanhol da Espanha",
+      "curriculum_version": "1.0.0",
+      "first_lesson": "S01",
+      "id_prefix": "S",
+      "card_directory": "es-ES/cards",
+      "cards_per_block": 6,
+      "index": "es-ES/CURRICULO.md",
+      "route": "es-ES/route.json",
+      "card_count": 586,
+      "language_rules": "es-ES/INSTANT.md"
     }
   }
 }

@@ -11,3 +11,6 @@ Fonte: main de guyoshi/Lexorune, curriculum/worlds/01-island/en.json até 15-obs
 
 ## Atualização v2.1.0 — 22/12/2026
 - 26 primeiras fichas de núcleo comunicativo, 15 fichas adicionais (44 chunks de prática, um equivalente a A53.2 e um checkpoint), 583 fichas/2718 alvos/17 checkpoints. Todos os alvos originais e IDs preservados. Rota não numérica por next/prev; descartada uma referência de revisão que ficaria futura. A01–A05 seguem primeiros. Audit.json inclui contagens atuais e ordem inicial. Não certificar fluência por contagem. Validação humana da nova sequência ainda pendente.
+
+## v2.3.0 — espanhol
+Curso independente publicado em es-ES/; inventário e auditoria próprios em es-ES/AUDITORIA.md e audit.json. Não traduzido automaticamente do inglês. EN e seus estados permanecem intactos.
