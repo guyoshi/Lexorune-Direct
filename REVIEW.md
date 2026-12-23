@@ -30,3 +30,6 @@ A fila por modalidade mede retenção; o mapa opcional `state.difficulties` mede
 - Relatório sob demanda: ativos/em melhora primeiro, observação separada, resolvidos como conquistas históricas. Exibir código compreensível e expressão da ficha, primeira/última ocorrência, dias de erro, recuperações recentes, reincidências e próxima revisão; agrupar por categoria para detectar padrões entre itens sem generalizar que toda uma regra foi dominada. Não recitar histórico ao aluno diariamente.
 
 Na gravação aplicar schedule/upsert e trackDifficulties uma vez por novo evento único, no mesmo JSON e revisão. No reset TESTE esvaziar difficulties. review.mjs implementa a regra de projeção e seleção; o GPT Instant aplica-a manualmente se não executar JS. Sem escrita confirmada, comunicar pendência. 
+
+## Parada de sessão (v2.2.2)
+O prazo da sessão não corta uma ficha didática ativa; ao acabar durante revisão, preservar tentativas reais, deferir pendentes conforme regra e salvar sem iniciar ficha. Parada explícita durante revisão tem o mesmo tratamento. Refazer uma ficha interrompida por pedido explícito não reabre revisão diária já concluída, não duplica eventos e não aumenta intervalo por acertos no mesmo dia.
